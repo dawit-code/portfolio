@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>personal portfolio website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />  
+    
+</head>
+<body>
+
+    <div id="header">
+       <div class="container">
+           <nav>
+               <img src=""  class = "logo">
+               <ul id="sidemenu">
+                   <li ><a href="#header">Home</a></li>
+                   <li><a href="#about">About</a></li>
+                   <li><a href="#services">Service</a></li>
+                   <li><a href="#portfolio">Portfolio</a></li>
+                   <li><a href="#contact">Contact</a></li>
+                   <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+               </ul>
+               <i class="fa-solid fa-bars"  onclick="openmenu()"></i>
+           </nav>
+        <div class="header-text">
+            <h1 style="font-family: verdana">Hey I am Dawit Atnkut</h1>
+            <p>Web Developer & Logo Designer</span> </h1>
+        </div>
+       
+       </div>
+    </div>
+    <!-- --------------About--------------- -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-first-col">
+                <img src="images/looks22.png"  >
+            </div>
+            <div class="about-second-col">
+                <h1 class="subtitle" style="font-size: 40px; margin-bottom:25px; margin-right: 100px;">About Me</h1>
+                <p style="margin-bottom:35px; margin-right: 100px;">Hi, I’m Dawit — a passionate student at Gondar University campus and aspiring web developer. I enjoy bringing creative ideas to life through clean and modern design. I’m currently learning front-end and back-end development, focusing on HTML, CSS, JavaScript, and React. My goal is to build responsive, user-friendly websites and continue improving my programming skills to become a full-stack developer. Outside of coding, I love learning new technologies and exploring creative projects that challenge me to grow. </p>
+              <div class="tab-titles" >
+                  <p class="tab-links active-link" onclick="opentab('skills')"><button class="my-idea">Skills</button ></p>
+                  <p class="tab-links" onclick="opentab('experience')"><button class="my-idea">Experience</button></p>
+                  <p class="tab-links" onclick="opentab('education')"><button class="my-idea">Education</button></p>
+              </div>
+              <div class="tab-contents active-tab" id="skills">
+                  <ul style="margin-right: 100px;">
+                      <li><SPAN>Web Development</SPAN><br>Web App Development</li>
+                      <li><SPAN>Logo Design</SPAN><br>Design logo and banner by using illustrator and others</li>
+                      <li><SPAN>Video Editing</SPAN><br>Make a video By adding cretivity with bettter quality</li>
+                  </ul>
+              </div>
+              <div class="tab-contents" id="experience">
+                <ul style="margin-right: 100px;">
+                    
+                    <li ><SPAN>Web Development</SPAN><br>I made scientific calculator, weather app, a game of rock papper scissors, todo list, stop watch and other while i was practicing</li>
+                    
+                    <li ><SPAN>Logo Design</SPAN><br>I made a logo and some banners by using adobe illustrator for instance i made a coffee house logo and an ice cream house logo and some others </li>
+                </ul>
+            </div>
+            <div class="tab-contents" id="education" >
+                <ul style="margin-right: 100px;">
+                    <li><SPAN>Web Development</SPAN><br>I learned html and css and i am already done my javascript course and next i intend to learn react, node js and others back-end we development and other courses that will make me master of the web development</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+    </div>
+</div>
+ 
+<!-- ...................services............ -->
+
+<div id="services">
+    <div class="container">
+        <h1 class="subtitle" style="font-size: 40px;">My Service</h1>
+        <div class="worklist">
+            <div class="work">
+                <img src="images/logo design22.png" alt="">
+                <div class="layer">
+                    <h3>Logo Design</h3>
+                    <p>I design simple yet powerful logos that reflect brand identity and creativity. My goal is to make every design unique, professional, and memorable — helping individuals or businesses stand out visually with a strong first impression.</p>
+                    <a href=""></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/video edit22.png" alt="">
+                <div class="layer">
+                    <h3>Video Editing</h3>
+                    <p style="overflow: scrool;">I produce and edit videos that capture attention and tell stories effectively. From trimming and transitions to adding effects and sound, I bring creativity and detail to every project, making videos polished and engaging.</p>
+                    <a href=""></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/web developer22.png" alt="">
+                <div class="layer">
+                    <h3>Web developer</h3>
+                    <p>I create responsive and user-friendly websites that look great on any device. I focus on clean design, smooth functionality, and optimized performance. Whether it’s a personal portfolio or a business website, I bring ideas to life using modern web technologies.</p>
+                    <a href=""></a>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+
+
+
+<!-- ..................portfolio............. -->
+
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title" style="font-size: 40px;">Portfolio</h1>
+        <div class="services-list">
+            <div>
+                <img src="images/weather.jpg" alt="" style="width: 10rem; height: 10rem; border-radius: 25px; display: flex; align-items: center; justify-content: center;">
+                <h2 style="">Weather App</h2>
+                <p></p>
+                
+            </div>
+            <div>
+                <img src="images/cal.jpg" alt="" style="width: 10rem; height: 10rem; border-radius: 25px; display: flex; align-items: center; justify-content: center;"> 
+                <h2>Calculator</h2>
+                <p></p>
+
+            </div>
+            <div>
+                <img src="images/rock22.png" alt="" style="width: 10rem; height: 10rem; border-radius: 25px; display: flex; align-items: center; justify-content: center;">
+                <h2>Game of Rock Papper Scissors</h2>
+                <p></p>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ........................contact...................... -->
+
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p> <i class="fa fa-paper-plane"></i>dawitatnkut4@gmail.com</p>
+                <p> <i class="fa-solid fa-phone"></i>0975971142</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/p/1HAZVjLDGw/"><i class="fa-brands fa-facebook"></i> </a>
+                    <a href="https://www.instagram.com/daw_it2024?igsh=MXBueXE0OWRreXM0cg=="><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://youtube.com/@dawitatnkut123?si=tH06j3ADcTNmHxIf"><i class="fa-brands fa-youtube"></i>                    </i></a>
+                    <a href="https://www.tiktok.com/@dawit_fun_guy?_t=ZM-90wpaZ8mr0N&_r=1"><i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+
+            </div>
+            <div class="contact-right">
+                <form id="conta" >
+                    <input type="text" name="Name" placeholder="Your name" required>
+                    <input type="email" name="email" placeholder="Your email" required>
+                    <textarea name="Message" rows="6" placeholder="Your message"></textarea>
+                    <button type="submit" class="btn btn2" id="mySubmit">Submit</button>
+                </form>
+            </div>
+            <p id="message" style="margin-left: 500px;" margin-top: 20px;></p>
+
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright ©️ 2025 Dawit Atnkut || All rights reserved</p>
+    </div>
+</div>
+
+
+<script>
+    const form = document.getElementById("conta");
+    const formMessage = document.getElementById("message");
+    
+    form.addEventListener("submit", function(event) {
+      event.preventDefault(); // prevent real submit
+    
+      const name = form.elements["Name"].value.trim();
+      const email = form.elements["email"].value.trim();
+      const message = form.elements["Message"].value.trim();
+    
+      // Reset message
+      formMessage.textContent = "";
+      formMessage.style.display = "none";
+    
+      // Simple validation
+      if (name === "" || email === "" || message === "") {
+        setError("⚠️ Please fill in all fields before sending!");
+      } else if (!validateEmail(email)) {
+        setError("⚠️ Please enter a valid email address!");
+      } else {
+        setSuccess("✅ Your message has been sent successfully!");
+        form.reset();
+      }
+    });
+    
+    // Function to show error message
+    function setError(message) {
+      formMessage.textContent = message;
+      formMessage.style.color = "red";
+      formMessage.style.display = "block";
+    }
+    
+    // Function to show success message
+    function setSuccess(message) {
+      formMessage.textContent = message;
+      formMessage.style.color = "green";
+      formMessage.style.display = "block";
+    }
+    
+    // Email validation function
+    function validateEmail(email) {
+      const re = /^[A-Za-z0-9._%-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,6}$/;
+      return re.test(email);
+    }
+    </script>
+    
+    
+    
+
+<script>
+
+var tablinks = document.getElementsByClassName("tab-links");
+var tabcontents = document.getElementsByClassName("tab-contents");
+
+function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab")
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    
+    
+    
+    }
+
+
+</script>
+
+
+<script>
+    let sidemenu = document.getElementById("sidemenu");
+    let menuIcon = document.querySelector("nav .fa-bars");
+    let closeIcon = document.querySelector("nav .fa-xmark");
+  
+    function openmenu() {
+      sidemenu.style.right = "0";
+      menuIcon.style.display = "none";
+      closeIcon.style.display = "block";
+    }
+  
+    function closemenu() {
+      sidemenu.style.right = "-220px";
+      menuIcon.style.display = "block";
+      closeIcon.style.display = "none";
+    }
+  </script>
+
+
+
+</body>
+</html>
+
+
+
+
+
+
